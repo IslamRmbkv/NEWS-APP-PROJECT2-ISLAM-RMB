@@ -2,7 +2,7 @@
 
 Presentation:
 
-Figma:
+Figma:https://www.figma.com/design/0omGfrEouPiaOWYjsQLWDN/news-app1?node-id=0-1&t=UECzj5lQqkbY5TOl-1
 # 📰 News Aggregator App
 
 **News Aggregator** — это веб-приложение для удобного чтения свежих новостей с фильтрацией по рубрикам. Проект подтягивает актуальные сводки мировых изданий в реальном времени и предлагает чистый, адаптивный интерфейс для быстрого поиска статей.
