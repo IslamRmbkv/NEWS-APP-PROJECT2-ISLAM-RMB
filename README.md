@@ -1,6 +1,6 @@
 # NEWS-APP-PROJECT2-ISLAM-RMB
 
-Presentation: https://canva.link/web-project-2-isl-rmb
+Presentation: [https://canva.link/web-project-2-isl-rmb](https://drive.google.com/file/d/14-DjwZKcYaDpvq9nFRMG9M4tWVuKKZVD/view?usp=drivesdk)
 
 Figma:https://www.figma.com/design/0omGfrEouPiaOWYjsQLWDN/news-app1?node-id=0-1&t=UECzj5lQqkbY5TOl-1
 # 📰 News Aggregator App
